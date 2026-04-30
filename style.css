@@ -1,0 +1,39 @@
+body{
+    background-color: bisque;
+}
+.center {
+ display: block;
+ margin-left: auto;
+ margin-right: auto;
+ width:300px;
+ height:200px;
+}
+input, select {
+  width: 40%;
+  padding: 12px;
+  margin: 8px 0;
+  display: inline-block;
+  border: 1px solid #ccc;
+  border-radius: 4px;
+  box-sizing: border-box;}
+.img{
+    transition: transform 0.4s ease,
+    boxshadow o.4s ease,
+    filter 0.4s ease;
+}
+.img:hover{
+    transform:sale(1.08);
+    box-shadow: 0px 14px 30px rgba(0,0,0,0.45);
+}
+h1{
+    text-align: center;
+    font-size: 50px;
+    color: cadetblue;
+}
+.form {
+  border-radius: 10px;
+  padding: 20px;
+  text-align: center;
+  font-size: 30px;
+
+}
